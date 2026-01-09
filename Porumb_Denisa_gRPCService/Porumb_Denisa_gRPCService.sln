@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Porumb_Denisa_gRPCService", "Porumb_Denisa_gRPCService.csproj", "{7F391F82-B59B-4DB7-AE66-06298A60D92D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gRPCClient", "..\gRPCClient\gRPCClient.csproj", "{ADA24718-21C3-4FF8-AE0A-350002F8D3CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F391F82-B59B-4DB7-AE66-06298A60D92D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F391F82-B59B-4DB7-AE66-06298A60D92D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F391F82-B59B-4DB7-AE66-06298A60D92D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F391F82-B59B-4DB7-AE66-06298A60D92D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADA24718-21C3-4FF8-AE0A-350002F8D3CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADA24718-21C3-4FF8-AE0A-350002F8D3CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADA24718-21C3-4FF8-AE0A-350002F8D3CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADA24718-21C3-4FF8-AE0A-350002F8D3CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05B53D87-2F83-43D9-B853-8C27F303C88D}
+	EndGlobalSection
+EndGlobal
